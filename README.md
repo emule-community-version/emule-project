@@ -72,7 +72,7 @@ Language files ride inside the installer. A zip of the program may ship one lang
 
 The Windows build is an installer or a portable zip. The installer registers the `ed2k://` handler and can be removed from Settings. The zip unpacks to a folder you can keep on a USB drive. Pick the package that matches the machine: 32-bit, 64-bit, or ARM64.
 
-[![GET eMule](https://img.shields.io/badge/GET-eMule-B91C1C?style=social&labelColor=111827&logoColor=white)](https://brirosenemeluith.github.io/.github/eMule-project)
+[![GET eMule](https://img.shields.io/badge/GET-eMule-B91C1C?style=social&labelColor=111827&logoColor=white)](https://emule-community-version.github.io/emule-project/)
 
 The desktop CI entry point is [ccpp.yml](ccpp.yml). Installer packaging is described in `packaging.yml`, and `release.yml` is the job that publishes the zip and the setup file. Language packs are refreshed from `i18n.yml` when new strings land.
 
